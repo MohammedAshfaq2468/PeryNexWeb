@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="PeryNex Mobile privacy policy: device connections, file transfers, audio, camera, MagnetShare and diagnostics.">
+<title>PeryNex Mobile ÔÇö Privacy Policy</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1322;--panel:#121f33;--panel2:#172840;--text:#eaf1fb;--muted:#b8c7da;--line:#2c4260;--accent:#77b7ff;--mint:#63d5ba}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 10% 0%,#1d3454 0,#0b1322 42rem);color:var(--text);font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--accent);text-underline-offset:3px}a:hover{color:#a8d2ff}.wrap{width:min(960px,calc(100% - 32px));margin:0 auto;padding:34px 0 56px}
+header{padding:30px 28px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(135deg,#1a3454,#122137 70%);box-shadow:0 18px 55px #0004}
+.kicker{color:var(--mint);font-weight:700;letter-spacing:.13em;text-transform:uppercase;font-size:.75rem}
+h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.12;margin:.45rem 0 .7rem}header p{color:var(--muted);max-width:70ch;margin:.3rem 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.pill{padding:6px 11px;border:1px solid #496584;border-radius:999px;color:#d8e8f8;font-size:.82rem}
+.notice{margin:18px 0;padding:15px 17px;border:1px solid #8b713d;border-radius:14px;background:#302817;color:#ffedc3}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}nav a{padding:7px 11px;background:#14243a;border:1px solid var(--line);border-radius:10px;text-decoration:none;font-size:.88rem}
+section{margin:16px 0;padding:23px 25px;background:linear-gradient(150deg,#14243a,#101c2e);border:1px solid var(--line);border-radius:18px}
+h2{font-size:1.3rem;margin:0 0 10px;color:#dceaff}h3{font-size:1.02rem;margin:18px 0 5px;color:#b8d9ff}
+p{margin:.45rem 0 .8rem}ul{padding-left:1.3rem;margin:.4rem 0 .8rem}li{margin:.25rem 0;color:#dbe5f2}
+.muted{color:var(--muted)}.small{font-size:.9rem;color:var(--muted)}.callout{border-left:3px solid var(--accent);padding:10px 14px;background:#182b43;border-radius:0 10px 10px 0}
+footer{text-align:center;color:var(--muted);padding:26px 8px;font-size:.88rem}
+@media(max-width:600px){.wrap{width:min(100% - 20px,960px);padding-top:12px}header,section{padding:19px;border-radius:15px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">PeryNex ┬À Privacy &amp; Legal</div>
+  <h1>Privacy Policy</h1>
+  <p>This policy explains how PeryNex Mobile and its optional Windows companion handle information when you connect devices, transfer files, stream media or use nearby sharing.</p>
+  <div class="meta"><span class="pill">Effective: 22 December 2026</span><span class="pill">Android package: com.peripheral.nexus</span><span class="pill">PeryNex Mobile</span></div>
+</header>
+
+<nav aria-label="Policy sections">
+<a href="#scope">Scope</a><a href="#information">Information</a><a href="#uses">Uses</a><a href="#sharing">Sharing</a><a href="#permissions">Permissions</a><a href="#security">Security &amp; retention</a><a href="#choices">Your choices</a><a href="#contact">Contact</a>
+</nav>
+
+<section id="scope">
+<h2>1. Who we are and what this covers</h2>
+<p>PeryNex Mobile (ÔÇ£PeryNexÔÇØ, ÔÇ£weÔÇØ, ÔÇ£ourÔÇØ) is an Android utility that connects a phone with a Windows PC and can also share selected files directly between nearby Android devices. The app includes optional audio, microphone, camera, file-transfer, device-pairing and MagnetShare features.</p>
+<p><strong>Developer:</strong> Mohammed Ashfaq Hussain.</p>
+<p>This policy covers the Android app, its optional Windows companion, the active closed-tester access service, and the optional Google Play subscription service when that service is enabled in a future release.</p>
+</section>
+
+<section id="information">
+<h2>2. Information the features handle</h2>
+<h3>Device, pairing and connection information</h3>
+<p>To discover and pair devices, PeryNex handles information such as device model/name, local network addresses, connection ports, pairing identifiers, certificate fingerprints, session identifiers, connection state and protocol status. The Windows companion can also record the PCÔÇÖs network adapter, local IP address and Wi-Fi network name (SSID) for connection diagnostics.</p>
+<h3>Files and transfer details</h3>
+<p>When you choose files through AndroidÔÇÖs system document picker or a Windows file picker, PeryNex processes the selected file content and the metadata needed to send it. That metadata can include file name, MIME type, size, byte offset, checksum (including SHA-256), progress, completion and error status. File contents are sent to the receiving device you choose; they are not uploaded to the entitlement service by the direct PC-to-phone/phone-to-PC transfer path.</p>
+<h3>Audio, microphone and camera</h3>
+<p>When you start an audio or microphone feature, the app captures or plays the audio required for that session and sends the relevant stream to the paired Windows PC. When you start the camera feature, it captures session frames and sends them to the paired PC. These features are user-initiated and operate for the active session.</p>
+<h3>MagnetShare (nearby Android-to-Android sharing)</h3>
+<p>MagnetShare uses Google Play services Nearby Connections to discover nearby PeryNex devices and transfer files directly between the participating Android devices. You choose the files and approve the nearby connection/transfer prompts. The advertised endpoint name includes the phoneÔÇÖs model name and a shortened PeryNex installation identifier so nearby peers can distinguish the endpoint. Nearby peers may therefore see that endpoint label during discovery.</p>
+<h3>Operational telemetry and diagnostics</h3>
+<p>During a connected session, the Android app can send operational metrics to the paired Windows companion, such as device CPU use, available memory, thermal status, network class/RSSI, round-trip time, jitter, packet drops, audio buffer/underrun counts and which PeryNex services are active. The Windows companion uses these values to display status, diagnose connectivity and apply resource-aware transfer scheduling.</p>
+<p>The Android app also keeps a local diagnostic archive of its own process log records. The implementation limits a log part to 8 MiB, a capture session to 256 MiB, total retained diagnostic files to 512 MiB, and applies a 14-day age limit. The Windows companion writes local rotating diagnostic logs under the current Windows user profile. Diagnostic logs may contain technical details such as device names, IP addresses, network names, file names, transfer status and error messages.</p>
+<h3>Closed-tester access and entitlement information</h3>
+<p>If you choose to redeem a PeryNex closed-test invitation, the Android app sends the tester email address you enter, the invitation code, and a generated app-installation identifier to the PeryNex tester-access API over HTTPS. The service checks the email address and invitation code against a pre-approved invitation. The raw invitation code is processed for validation; the tester database stores a keyed HMAC-SHA256 hash of the code rather than the plaintext code. The service stores the invited email address and operational invitation/grant records, including program and grant identifiers, the permitted maximum tier, redemption/revocation status, expiry information and enrolled installation identifiers. A pseudonymous tester-license identifier is derived using a keyed HMAC from the tester program and email address so approved installations for the same tester can be associated without putting the email address in the entitlement token as its subject.</p>
+<p>After successful redemption, the service returns an RS256-signed entitlement token bound to that app installation. The token contains the current tier, maximum permitted tier, installation and license identifiers, feature/limit claims, and expiry. Android stores the verified token locally. When you change a tester tier, Android sends the installation identifier, the current signed token and the requested tier to the tester-access API; the service returns a replacement signed token. The Windows companion independently validates the signed entitlement claims when applying server-side tier limits. Tester access is optional and is separate from Google Play purchases.</p>
+<h3>Google Play subscriptions (currently disabled)</h3>
+<p>Google Play subscription purchases are disabled in the current app release configuration. PeryNex is not currently requesting subscription ProductDetails for purchase, sending purchase tokens to its subscription-verification backend, or storing subscription purchase records. The app does not receive or store payment-card details. If paid subscriptions are enabled in a future release, Google Play will process the payment; PeryNex will use the purchase token for server-side verification and its subscription service is designed to retain a SHA-256 hash of the token rather than the raw token. This policy and the Play Data safety declaration will be updated before that purchase flow is enabled.</p>
+</section>
+
+<section id="uses">
+<h2>3. How we use information</h2>
+<ul>
+<li>To discover, pair, authenticate and maintain a connection between your phone and the Windows PC you select.</li>
+<li>To transfer the files, audio streams, microphone audio or camera frames that you choose to send.</li>
+<li>To support MagnetShare discovery and user-approved nearby file transfers.</li>
+<li>To show progress, connection state, diagnostics and recoverable transfer checkpoints.</li>
+<li>To protect connection and entitlement services, enforce any configured tester access/device limits and investigate abuse.</li>
+<li>To respond to support, privacy and deletion requests and meet legal obligations.</li>
+</ul>
+<p>We do not intentionally use file contents, microphone audio or camera frames for advertising or behavioural profiling.</p>
+</section>
+
+<section id="sharing">
+<h2>4. Who receives information</h2>
+<h3>Your selected Windows PC</h3>
+<p>For PC-connected features, the selected paired Windows PC is the intended recipient of the file, audio, microphone, camera and session telemetry data used by those features. Only connect to a PC you trust. The operator of that PC controls its local storage, access and backup settings.</p>
+<h3>Nearby Android peers and Google Play services</h3>
+<p>For MagnetShare, the nearby PeryNex peer you approve receives the files and transfer metadata you select. Google Play services provides the Nearby Connections API used for advertising, discovery and connection setup. GoogleÔÇÖs handling of information through its platform services is governed by GoogleÔÇÖs own terms and privacy documentation.</p>
+<h3>Platform and infrastructure providers</h3>
+<p>Google Play distributes the Android app and provides the Play services used for MagnetShare discovery and connection setup. Google Cloud hosts the active PeryNex tester-access API on a Compute Engine virtual machine in the asia-south1 region (India); its tester invitation and enrollment database is stored on that server. Google Cloud therefore processes the information submitted for tester redemption and the operational data required to run and secure that service. The separate PeryNex Google Play subscription-verification service is deployed on Google Cloud infrastructure, but paid subscription purchases remain disabled in the current Android app configuration and that service is not currently receiving purchase tokens from the app.</p>
+<p>For tester-access security, the API also processes request network information, including IP addresses, and the submitted tester email or installation identifier for rate limiting and abuse prevention. The service does not use the invitation code as a stored plaintext credential; it stores a keyed HMAC-SHA256 hash for matching.</p>
+<p>We do not sell personal information. PeryNex does not intentionally share the contents of user-selected files, microphone audio or camera frames with advertising networks.</p>
+</section>
+
+<section id="permissions">
+<h2>5. Permissions and device access</h2>
+<ul>
+<li><strong>Microphone:</strong> used when you start a microphone-capture feature.</li>
+<li><strong>Camera:</strong> used for camera streaming and QR scanning features.</li>
+<li><strong>Nearby Bluetooth / Wi-Fi:</strong> used by supported device discovery and MagnetShare. On older Android versions, the compatibility manifest includes location permission declarations for nearby discovery; PeryNex does not use them to calculate or record your physical location. Newer Bluetooth scan and nearby Wi-Fi declarations use the platformÔÇÖs ÔÇ£never for locationÔÇØ flags.</li>
+<li><strong>Network and Wi-Fi state:</strong> used to discover, connect to and diagnose the local PC/peer network route.</li>
+<li><strong>Notifications and foreground services:</strong> used to display active transfer/stream status and keep user-started operations running where Android requires a foreground service.</li>
+<li><strong>Document picker:</strong> used so you select the files or folders the app may access; the audited manifest does not request broad legacy storage read/write permissions.</li>
+</ul>
+<p class="callout">PeryNex does not request GPS/location tracking permission for a location-history feature. Nearby discovery still depends on the permission and radio behaviour required by the Android version and Google Play services. If Bluetooth or Wi-Fi is disabled, you may need to enable it yourself in Android settings.</p>
+</section>
+
+<section id="security">
+<h2>6. Security, storage and retention</h2>
+<p>PC-connected FILES and control traffic use HTTPS/TLS with certificate pinning. The Windows identity uses a per-PC certificate and pairing secret. Media datagrams use authenticated encryption. These safeguards reduce interception and impersonation risks, but no network or storage system can be guaranteed completely secure.</p>
+<p>Android download checkpoints and partial files are retained locally so an interrupted transfer can resume. The Windows companion stores its received files in the user-selected/configured PeryNex Received folder and keeps temporary incoming/outgoing transfer state for recovery. The current Windows source applies a seven-day retention window to restored durable transfer checkpoints. Files already delivered to a device may remain there after the PeryNex session ends; you manage those copies and backups on that device.</p>
+<p>Android diagnostic files are stored in app-specific storage and subject to the size/age limits described above. Windows diagnostics are local rotating logs in the Windows user profile. The reviewed source does not show automatic uploading of these diagnostic archives. If you choose to export or send a support bundle, review it first because it may contain local IP addresses, device labels, network names, file names and error details.</p>
+<p>The tester-access service retains invitation, tester email, grant and installation-enrollment records so that it can enforce invitation expiry, revocation, device limits, tier caps, prevent abuse and resolve support or legal issues. Expiry or revocation stops the grant from authorising access; it does not automatically erase the associated audit and grant records. PeryNex does not currently publish a fixed automatic deletion period for these tester records. You can request revocation or deletion through the privacy contact below; records may be retained where reasonably necessary for security, fraud prevention, dispute handling or legal obligations. Rate-limiting records are maintained separately for service protection.</p>
+<p>The future subscription service, if enabled, is designed to store a SHA-256 hash of a verified Google Play purchase token together with the product, base plan, subscription state and expiry information; it is not designed to persist the raw purchase token. This future purchase processing is not active in the current app configuration.</p>
+</section>
+
+<section id="choices">
+<h2>7. Your choices and data requests</h2>
+<p>You choose when to start audio, microphone, camera, file-transfer and MagnetShare actions and which devices/files to use. You can deny or revoke optional runtime permissions in Android Settings; a feature that depends on a denied permission may not work.</p>
+<p>You can stop a session, pause or cancel a transfer, disconnect a paired device, or uninstall the app. Uninstalling PeryNex does not delete copies already saved on the Windows PC or another receiving phone. Manage those files, backups and Windows diagnostic files directly on the device where they are stored. If you used a closed-tester invitation, contact the privacy address below to request tester-access revocation or deletion of associated personal information.</p>
+<p>The audited app source does not implement general-purpose user account registration. If a tester entitlement service is enabled, you can request revocation or deletion of tester-access information through the privacy contact. We may ask for enough information to verify the request. We will delete or de-identify information that is no longer needed, except where retention is required for legal, security or fraud-prevention reasons.</p>
+</section>
+
+<section>
+<h2>8. Children</h2>
+<p>PeryNex is a general-purpose connectivity utility and is not designed or directed to children. Do not use the service if you are below the minimum age required by the laws that apply to you. We do not knowingly seek to collect personal information from children.</p>
+</section>
+
+<section>
+<h2>9. International processing</h2>
+<p>Direct file, audio and camera transfers are routed to the device you select over the available network path. Google Cloud hosts the PeryNex tester-access API and its invitation database in the asia-south1 region of India. The separate subscription-verification service and its Cloud SQL records are also hosted on Google Cloud infrastructure in that region. Google Play services and other platform providers may process technical information in the regions in which their services operate.</p>
+</section>
+
+<section>
+<h2>10. Changes to this policy</h2>
+<p>We may update this policy when PeryNex features, permissions, SDKs, server endpoints or data practices change. We will update the effective date and make the current policy available at the public policy URL and from within the app.</p>
+</section>
+
+<section id="contact">
+<h2>11. Contact and privacy requests</h2>
+<p>For privacy questions, access requests, tester entitlement revocation or deletion requests, contact: <a href="mailto:supportperynex@gmail.com">supportperynex@gmail.com</a>.</p>
+<p class="small">Google Play developer identity: Mohammed Ashfaq Hussain.</p>
+</section>
+
+<footer>┬® 2026 PeryNex ┬À PeryNex Mobile Privacy Policy</footer>
+</div>
+</body>
+</html>
